@@ -11,6 +11,7 @@ Required [Elements](https://elements.polymer-project.org/)
 
 * [iron-ajax](https://elements.polymer-project.org/elements/iron-ajax)
 * [iron-localstorage](https://elements.polymer-project.org/elements/iron-localstorage) (included in app build)
+* [iron-input](https://elements.polymer-project.org/elements/iron-input)
 * [paper-input](https://elements.polymer-project.org/elements/paper-input)
 * [paper-button](https://elements.polymer-project.org/elements/paper-button)
 
