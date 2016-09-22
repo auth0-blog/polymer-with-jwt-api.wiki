@@ -20,25 +20,24 @@ Potential Enhancement Elements
 
 Ajax Resources:
 
-* https://elements.polymer-project.org/elements/iron-ajax
-* http://stackoverflow.com/questions/33476444/how-does-http-post-work-in-polymer
-* https://medium.com/@fokusman/how-to-make-ajax-calls-in-polymer-js-8ba6b893ebf8#.eh3sfpodi
-* https://www.youtube.com/watch?v=k1eR_3KqJms
-* http://stackoverflow.com/questions/30565058/polymer-1-0-iron-ajax
+* [iron-ajax](https://elements.polymer-project.org/elements/iron-ajax)
+* [SO: How does HTTP POST work in Polymer](http://stackoverflow.com/questions/33476444/how-does-http-post-work-in-polymer)
+* [How to make Ajax calls in Polymer](https://medium.com/@fokusman/how-to-make-ajax-calls-in-polymer-js-8ba6b893ebf8#.eh3sfpodi)
+* [SO: Polymer iron-ajax](http://stackoverflow.com/questions/30565058/polymer-1-0-iron-ajax)
 
 Events
 
-* https://www.polymer-project.org/1.0/docs/devguide/events
+* [Events](https://www.polymer-project.org/1.0/docs/devguide/events)
 
 Templating Resources:
 
-* https://www.polymer-project.org/1.0/docs/devguide/templates
-* https://www.polymer-project.org/1.0/docs/devguide/templates#dom-if
+* [Templates](https://www.polymer-project.org/1.0/docs/devguide/templates)
+* [Conditional Templates](https://www.polymer-project.org/1.0/docs/devguide/templates#dom-if)
 
 Styling Resources:
 
-* https://www.polymer-project.org/1.0/docs/devguide/styling
-* https://material.google.com/style/color.html
+* [Styling](https://www.polymer-project.org/1.0/docs/devguide/styling)
+* [Material color](https://material.google.com/style/color.html)
 
 Elements
 
