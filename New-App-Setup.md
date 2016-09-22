@@ -9,3 +9,8 @@ Next:
 1. Install additional elements: `bower install --save PolymerElements/iron-ajax PolymerElements/paper-input PolymerElements/paper-button`
 2. Import `iron-ajax`, `iron-localstorage`, `iron-input`, `paper-input`, and `paper-button` in `my-app.html`
 3. Serve the project: `polymer serve` (browse to [http://localhost:8080](http://localhost:8080))
+
+Clone and run the API:
+
+1. Clone [nodejs-jwt-authentication-sample](https://github.com/auth0-blog/nodejs-jwt-authentication-sample)
+2. Serve the API: `node server.js` (runs on [http://localhost:3001](http://localhost:3001))
