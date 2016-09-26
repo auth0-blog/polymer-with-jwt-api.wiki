@@ -7,7 +7,7 @@ There are several steps to renaming views in the Polymer starter kit. Follow the
 
 # Rename files
 
-> NOTE: names must have a hyphen in them. This is in accordance with the [Web Components spec](https://www.w3.org/TR/custom-elements/#valid-custom-element-name).
+> NOTE: names must contain at least one hyphen. This is in accordance with the [Web Components spec](https://www.w3.org/TR/custom-elements/#valid-custom-element-name).
 
 Change the following file names in the file structure:
 
